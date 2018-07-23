@@ -4,7 +4,7 @@
 # Visual Servoing test
 Turtlebot 모델과 visp_auto_tracker를 이용한 예제
 [참고](https://github.com/PamirGhimire/visualServoing_ROSProject)
-* PoseBased package만 빌드
+* PoseBased package를 src폴더로 복사한 후 빌드
 * 실행   
   * Launch   
 `roslaunch project_vs gazebo_qr`   
