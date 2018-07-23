@@ -2,7 +2,7 @@
 `sudo apt-get install ros-kinetic-vision-visp`
 
 # Visual Servoing test
-Pioneer 모델과 visp_auto_tracker를 이용한 예제
+Turtlebot 모델과 visp_auto_tracker를 이용한 예제
 [참고](https://github.com/PamirGhimire/visualServoing_ROSProject)
 * PoseBased package만 빌드
 * 실행   
