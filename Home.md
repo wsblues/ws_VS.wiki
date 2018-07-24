@@ -12,6 +12,6 @@ Turtlebot 모델과 visp_auto_tracker를 이용한 예제
      ```   
  package : gazebo, visp_auto_tracker, qt_pbvs, keyboard_op   
   * Navigation 모드   
-```bash
-rostopic pub /nav_status std_msgs/String "data: navdone"
-``` 
+     ```bash
+     rostopic pub /nav_status std_msgs/String "data: navdone"
+     ``` 
