@@ -7,7 +7,7 @@ Turtlebot 모델과 visp_auto_tracker를 이용한 예제
 * PoseBased package를 src폴더로 복사한 후 빌드
 * 실행   
   * Launch   
-`roslaunch project_vs gazebo_qr`   
+```roslaunch project_vs gazebo_qr```   
  package : gazebo, visp_auto_tracker, qt_pbvs, keyboard_op   
   * Navigation 모드   
-`rostopic pub /nav_status std_msgs/String "data: navdone"` 
+```rostopic pub /nav_status std_msgs/String "data: navdone"``` 
