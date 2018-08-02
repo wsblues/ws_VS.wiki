@@ -8,7 +8,10 @@ sudo apt-get install ros-kinetic-vision-visp
 Turtlebot 모델과 visp_auto_tracker를 이용한 예제
 [참고](https://github.com/PamirGhimire/visualServoing_ROSProject)
 * PoseBased package를 src폴더로 복사한 후 빌드 (catkin_make)   
-* CmakeLists.txt 파일 수정 : add_executable(qr_pbvs scripts/qr_pbvs.cpp)
+* CmakeLists.txt 파일 수정 
+    ```bash
+    add_executable(qr_pbvs scripts/qr_pbvs.cpp)
+    ```
 * 실행   
   * Launch   
      ```bash
