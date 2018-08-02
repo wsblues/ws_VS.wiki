@@ -11,7 +11,6 @@ Turtlebot 모델과 visp_auto_tracker를 이용한 예제
 * Turtlebot_Gazebo - `sudo apt-get install ros-indigo-turtlebot_gazebo`
 * PoseBased package를 src폴더로 복사한 후 빌드 (catkin_make)   
 * CmakeLists.txt 파일 수정 - `add_executable(qr_pbvs scripts/qr_pbvs.cpp)`
-    ```
 * 실행   
   * Launch   
      ```bash
